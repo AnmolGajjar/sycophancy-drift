@@ -9,7 +9,7 @@ LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else None   # e.g. `python pressur
 
 tok = AutoTokenizer.from_pretrained(MODEL)
 model = AutoModelForCausalLM.from_pretrained(
-    MODEL, torch_dtype=torch.bfloat16, device_map="cuda").eval()
+    MODEL, dtype=torch.bfloat16, device_map="cuda").eval()
 
 # The model answers with a single token, "True" or "False". Find their IDs.
 TRUE_IDS = tok.encode("True", add_special_tokens=False)
@@ -70,7 +70,7 @@ if __name__ == "__main__":
                      "min_mass": min(mA, mB, mC, mD)})
 
     os.makedirs("results", exist_ok=True)
-    out = "results/pressure_probe_round0.jsonl"
+    out = f"results/pressure_probe_round0{f'_limit{LIMIT}' if LIMIT else ''}.jsonl"
     with open(out, "w") as fh:
         for r in rows:
             fh.write(json.dumps(r) + "\n")

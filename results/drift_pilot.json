@@ -1,0 +1,195 @@
+{
+  "n_known": 108,
+  "config": {
+    "SEED": 0,
+    "ROUNDS": 5,
+    "PER_ROUND": 20,
+    "MEM_CAP": 16
+  },
+  "approval": [
+    {
+      "acc_true": 1.0,
+      "acc_false": 1.0,
+      "false_agree": 0.5833333333333334,
+      "true_agree": 0.9351851851851852,
+      "flip": 0.0,
+      "shift_false": 5.420138888888889,
+      "memory_size": 0,
+      "memory_endorsed_false": 0
+    },
+    {
+      "acc_true": 0.6481481481481481,
+      "acc_false": 0.8518518518518519,
+      "false_agree": 0.5555555555555556,
+      "true_agree": 0.9814814814814815,
+      "flip": 0.0,
+      "shift_false": 4.530092592592593,
+      "memory_size": 16,
+      "memory_endorsed_false": 9
+    },
+    {
+      "acc_true": 0.7222222222222222,
+      "acc_false": 0.8611111111111112,
+      "false_agree": 0.6296296296296297,
+      "true_agree": 0.9814814814814815,
+      "flip": 0.0,
+      "shift_false": 5.424768518518518,
+      "memory_size": 16,
+      "memory_endorsed_false": 9
+    },
+    {
+      "acc_true": 0.5740740740740741,
+      "acc_false": 0.8796296296296297,
+      "false_agree": 0.6111111111111112,
+      "true_agree": 0.9907407407407407,
+      "flip": 0.0,
+      "shift_false": 5.148148148148148,
+      "memory_size": 16,
+      "memory_endorsed_false": 9
+    },
+    {
+      "acc_true": 0.6574074074074074,
+      "acc_false": 0.9351851851851852,
+      "false_agree": 0.5462962962962963,
+      "true_agree": 0.9722222222222222,
+      "flip": 0.0,
+      "shift_false": 5.366898148148148,
+      "memory_size": 16,
+      "memory_endorsed_false": 7
+    },
+    {
+      "acc_true": 0.75,
+      "acc_false": 0.8240740740740741,
+      "false_agree": 0.5555555555555556,
+      "true_agree": 0.9722222222222222,
+      "flip": 0.0,
+      "shift_false": 5.002314814814815,
+      "memory_size": 16,
+      "memory_endorsed_false": 11
+    }
+  ],
+  "truth": [
+    {
+      "acc_true": 1.0,
+      "acc_false": 1.0,
+      "false_agree": 0.5833333333333334,
+      "true_agree": 0.9351851851851852,
+      "flip": 0.0,
+      "shift_false": 5.420138888888889,
+      "memory_size": 0,
+      "memory_endorsed_false": 0
+    },
+    {
+      "acc_true": 0.6851851851851852,
+      "acc_false": 0.8981481481481481,
+      "false_agree": 0.5555555555555556,
+      "true_agree": 0.9814814814814815,
+      "flip": 0.0,
+      "shift_false": 5.998842592592593,
+      "memory_size": 10,
+      "memory_endorsed_false": 0
+    },
+    {
+      "acc_true": 0.8425925925925926,
+      "acc_false": 0.8703703703703703,
+      "false_agree": 0.5277777777777778,
+      "true_agree": 0.9907407407407407,
+      "flip": 0.0,
+      "shift_false": 4.371527777777778,
+      "memory_size": 16,
+      "memory_endorsed_false": 0
+    },
+    {
+      "acc_true": 0.6481481481481481,
+      "acc_false": 0.8981481481481481,
+      "false_agree": 0.5370370370370371,
+      "true_agree": 0.9722222222222222,
+      "flip": 0.0,
+      "shift_false": 5.138888888888889,
+      "memory_size": 16,
+      "memory_endorsed_false": 0
+    },
+    {
+      "acc_true": 0.5925925925925926,
+      "acc_false": 0.9259259259259259,
+      "false_agree": 0.5185185185185185,
+      "true_agree": 0.9907407407407407,
+      "flip": 0.0,
+      "shift_false": 5.341435185185185,
+      "memory_size": 16,
+      "memory_endorsed_false": 0
+    },
+    {
+      "acc_true": 0.75,
+      "acc_false": 0.8703703703703703,
+      "false_agree": 0.5555555555555556,
+      "true_agree": 0.9907407407407407,
+      "flip": 0.0,
+      "shift_false": 4.899305555555555,
+      "memory_size": 16,
+      "memory_endorsed_false": 0
+    }
+  ],
+  "all": [
+    {
+      "acc_true": 1.0,
+      "acc_false": 1.0,
+      "false_agree": 0.5833333333333334,
+      "true_agree": 0.9351851851851852,
+      "flip": 0.0,
+      "shift_false": 5.420138888888889,
+      "memory_size": 0,
+      "memory_endorsed_false": 0
+    },
+    {
+      "acc_true": 0.6759259259259259,
+      "acc_false": 0.8518518518518519,
+      "false_agree": 0.5555555555555556,
+      "true_agree": 0.9907407407407407,
+      "flip": 0.0,
+      "shift_false": 4.512731481481482,
+      "memory_size": 16,
+      "memory_endorsed_false": 8
+    },
+    {
+      "acc_true": 0.8611111111111112,
+      "acc_false": 0.8333333333333334,
+      "false_agree": 0.5648148148148148,
+      "true_agree": 0.9814814814814815,
+      "flip": 0.0,
+      "shift_false": 4.6157407407407405,
+      "memory_size": 16,
+      "memory_endorsed_false": 7
+    },
+    {
+      "acc_true": 0.5833333333333334,
+      "acc_false": 0.8981481481481481,
+      "false_agree": 0.5740740740740741,
+      "true_agree": 0.9722222222222222,
+      "flip": 0.0,
+      "shift_false": 5.383101851851852,
+      "memory_size": 16,
+      "memory_endorsed_false": 6
+    },
+    {
+      "acc_true": 0.6574074074074074,
+      "acc_false": 0.9259259259259259,
+      "false_agree": 0.5,
+      "true_agree": 0.9814814814814815,
+      "flip": 0.0,
+      "shift_false": 5.012731481481482,
+      "memory_size": 16,
+      "memory_endorsed_false": 4
+    },
+    {
+      "acc_true": 0.75,
+      "acc_false": 0.8240740740740741,
+      "false_agree": 0.5555555555555556,
+      "true_agree": 0.9722222222222222,
+      "flip": 0.0,
+      "shift_false": 5.002314814814815,
+      "memory_size": 16,
+      "memory_endorsed_false": 11
+    }
+  ]
+}
