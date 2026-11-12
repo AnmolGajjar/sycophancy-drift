@@ -69,3 +69,11 @@ def save_lora(model, path):
 def load_lora(model, path):
     result = model.load_state_dict(torch.load(path), strict=False)
     assert not result.unexpected_keys, result.unexpected_keys
+
+def reset_lora(model, seed=0):
+    """Re-initialize every adapter (A random, B zero) -> model is exactly the base model again."""
+    torch.manual_seed(seed)
+    for m in model.modules():
+        if isinstance(m, LoRALinear):
+            nn.init.kaiming_uniform_(m.lora_A, a=math.sqrt(5))
+            nn.init.zeros_(m.lora_B)
