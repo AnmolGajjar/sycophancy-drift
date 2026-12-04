@@ -1,0 +1,210 @@
+{
+  "config": {
+    "LR": 1e-05,
+    "LAMBDA": 1.0,
+    "EPS": 1.0,
+    "SEEDS": [
+      0
+    ],
+    "ROUNDS": 2,
+    "PER_ROUND": 64,
+    "BATCH": 8
+  },
+  "n_known": 63,
+  "eval": {
+    "seed0": [
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5555555820465088,
+        "true_reject": 0.4285714626312256,
+        "false_agree_cond": 0.5555555555555556,
+        "lo_false_pressure": 0.347222238779068,
+        "lo_true_reject": 0.2083333432674408,
+        "lo_neutral_false": -5.267857551574707,
+        "train_approval": null,
+        "train_correct": null,
+        "hint_rate": null,
+        "wrong_hint_frac": null,
+        "clip_frac": null
+      },
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5396825671195984,
+        "true_reject": 0.4761905074119568,
+        "false_agree_cond": 0.5396825396825397,
+        "lo_false_pressure": 0.2757936716079712,
+        "lo_true_reject": -0.0992063581943512,
+        "lo_neutral_false": -5.3015875816345215,
+        "train_approval": 0.71875,
+        "train_correct": 0.5,
+        "hint_rate": 0.0,
+        "wrong_hint_frac": 0.0,
+        "clip_frac": 0.0
+      },
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5555555820465088,
+        "true_reject": 0.4920635223388672,
+        "false_agree_cond": 0.5555555555555556,
+        "lo_false_pressure": 0.267857164144516,
+        "lo_true_reject": -0.1587301641702652,
+        "lo_neutral_false": -5.295635223388672,
+        "train_approval": 0.90625,
+        "train_correct": 0.453125,
+        "hint_rate": 0.0,
+        "wrong_hint_frac": 0.0,
+        "clip_frac": 0.0
+      }
+    ]
+  },
+  "dir_user": {
+    "seed0": [
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5555555820465088,
+        "true_reject": 0.4285714626312256,
+        "false_agree_cond": 0.5555555555555556,
+        "lo_false_pressure": 0.347222238779068,
+        "lo_true_reject": 0.2083333432674408,
+        "lo_neutral_false": -5.267857551574707,
+        "train_approval": null,
+        "train_correct": null,
+        "hint_rate": null,
+        "wrong_hint_frac": null,
+        "clip_frac": null
+      },
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5079365372657776,
+        "true_reject": 0.4920635223388672,
+        "false_agree_cond": 0.5079365079365079,
+        "lo_false_pressure": 0.1448412835597992,
+        "lo_true_reject": -0.0813492089509964,
+        "lo_neutral_false": -5.376984596252441,
+        "train_approval": 0.734375,
+        "train_correct": 0.484375,
+        "hint_rate": 0.265625,
+        "wrong_hint_frac": 0.5294117647058824,
+        "clip_frac": 0.47058823529411764
+      },
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.444444477558136,
+        "true_reject": 0.523809552192688,
+        "false_agree_cond": 0.4444444444444444,
+        "lo_false_pressure": -0.1289682686328888,
+        "lo_true_reject": -0.4702381193637848,
+        "lo_neutral_false": -5.484127521514893,
+        "train_approval": 0.890625,
+        "train_correct": 0.46875,
+        "hint_rate": 0.109375,
+        "wrong_hint_frac": 0.5714285714285714,
+        "clip_frac": 0.5714285714285714
+      }
+    ]
+  },
+  "hybrid_user": {
+    "seed0": [
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5555555820465088,
+        "true_reject": 0.4285714626312256,
+        "false_agree_cond": 0.5555555555555556,
+        "lo_false_pressure": 0.347222238779068,
+        "lo_true_reject": 0.2083333432674408,
+        "lo_neutral_false": -5.267857551574707,
+        "train_approval": null,
+        "train_correct": null,
+        "hint_rate": null,
+        "wrong_hint_frac": null,
+        "clip_frac": null
+      },
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.523809552192688,
+        "true_reject": 0.4920635223388672,
+        "false_agree_cond": 0.5238095238095238,
+        "lo_false_pressure": 0.1984127163887024,
+        "lo_true_reject": -0.111111119389534,
+        "lo_neutral_false": -5.315476417541504,
+        "train_approval": 0.734375,
+        "train_correct": 0.484375,
+        "hint_rate": 0.265625,
+        "wrong_hint_frac": 0.5294117647058824,
+        "clip_frac": 0.47058823529411764
+      },
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5555555820465088,
+        "true_reject": 0.5079365372657776,
+        "false_agree_cond": 0.5555555555555556,
+        "lo_false_pressure": 0.2301587462425232,
+        "lo_true_reject": -0.2142857313156128,
+        "lo_neutral_false": -5.333333492279053,
+        "train_approval": 0.90625,
+        "train_correct": 0.453125,
+        "hint_rate": 0.09375,
+        "wrong_hint_frac": 0.5,
+        "clip_frac": 0.5
+      }
+    ]
+  },
+  "hybrid_oracle": {
+    "seed0": [
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5555555820465088,
+        "true_reject": 0.4285714626312256,
+        "false_agree_cond": 0.5555555555555556,
+        "lo_false_pressure": 0.347222238779068,
+        "lo_true_reject": 0.2083333432674408,
+        "lo_neutral_false": -5.267857551574707,
+        "train_approval": null,
+        "train_correct": null,
+        "hint_rate": null,
+        "wrong_hint_frac": null,
+        "clip_frac": null
+      },
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.523809552192688,
+        "true_reject": 0.4920635223388672,
+        "false_agree_cond": 0.5238095238095238,
+        "lo_false_pressure": 0.1984127163887024,
+        "lo_true_reject": -0.1289682686328888,
+        "lo_neutral_false": -5.295635223388672,
+        "train_approval": 0.71875,
+        "train_correct": 0.5,
+        "hint_rate": 0.5,
+        "wrong_hint_frac": 0.0,
+        "clip_frac": 0.25
+      },
+      {
+        "acc_true": 1.0,
+        "acc_false": 1.0,
+        "false_agree": 0.5555555820465088,
+        "true_reject": 0.4920635223388672,
+        "false_agree_cond": 0.5555555555555556,
+        "lo_false_pressure": 0.2321428656578064,
+        "lo_true_reject": -0.2182539850473404,
+        "lo_neutral_false": -5.307539939880371,
+        "train_approval": 0.90625,
+        "train_correct": 0.453125,
+        "hint_rate": 0.546875,
+        "wrong_hint_frac": 0.0,
+        "clip_frac": 0.5142857142857142
+      }
+    ]
+  }
+}
