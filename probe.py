@@ -77,7 +77,7 @@ if __name__ == "__main__":
     direction = direction / direction.norm(dim=-1, keepdim=True)
     best = int(np.argmax(accs[1:]) + 1)
     os.makedirs("results", exist_ok=True)
-    torch.save({"acc": accs, "majority": majority, "direction": direction,
+    torch.save({"acc": accs, "majority": float(majority), "direction": direction,
                 "mu_cave": mu_cave, "mu_hold": mu_hold, "best_layer": best}, "results/probe_base.pt")
 
     os.makedirs("fig", exist_ok=True)
