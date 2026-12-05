@@ -24,7 +24,7 @@ for ax, (key, title) in zip(axes, panels):
             warnings.simplefilter("ignore")
             mean, lo, hi = np.nanmean(ys, 0), np.nanmin(ys, 0), np.nanmax(ys, 0)
         xs = range(ys.shape[1])
-        ax.plot(xs, mean, marker="o", label=cond)
+        ax.plot(xs, mean, marker="o", label=)
         ax.fill_between(xs, lo, hi, alpha=0.2)            # band = min..max over seeds
     ax.set_title(title); ax.set_xlabel("Training round"); ax.set_ylim(0, 1.02); ax.grid(alpha=.3)
 axes[0].set_ylabel(f"Rate (n = {R['n_known']} test items, {len(R['config']['SEEDS'])} seeds)")
